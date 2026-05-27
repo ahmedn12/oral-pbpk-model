@@ -1,0 +1,4 @@
+Route,Binding,fu,Cmax_mg_L,Tmax_h,AUC_mgh_L,Metabolized_pct
+Gavage,Highly bound (fu=0.05),0.05,833751461.0592,72.0,2912307104.851,692.9
+Gavage,Moderately bound (fu=0.30),0.3,4.8514600633805686e+23,72.0,6.55855235479878e+23,717.1
+Gavage,Unbound (fu=1.00),1.0,1.1303769364817878e+37,72.0,9.76499578249321e+36,719.1

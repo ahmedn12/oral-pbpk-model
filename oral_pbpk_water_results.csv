@@ -1,0 +1,4 @@
+Route,Binding,fu,Css_mg_L
+Drinking water,Highly bound (fu=0.05),0.05,3.3648894780358595e+19
+Drinking water,Moderately bound (fu=0.30),0.3,1.6451063347105214e+52
+Drinking water,Unbound (fu=1.00),1.0,2.805615050183529e+82
